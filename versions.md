@@ -9,6 +9,23 @@ nav_order: 5
 
 
 ---
+## Build 214 — NEW: Regen on every drive and a CarPlay Regen tile; CHANGE: Battery Warmer tile redesigned, CarPlay Beta page is back
+
+NOTE TO TESTERS:  This is the first build of Version 3.6.  
+
+### NEW: Regen on every drive
+Each drive's page in History, and its share card, now shows Regen: the energy regenerative braking returned to the battery on that drive, read from the battery's own energy counter in steps of 0.1kWh. Drives recorded before this build show it too, as long as their History data lasts.
+
+### NEW: CarPlay Regen tile
+A new Regen tile in Customize Tiles shows this drive's regen so far, as a total over a green staircase that steps up each time the battery's counter moves. With no drive in progress, it shows your last drive, dimmed. It has its own Help tip.
+
+### CHANGE: Battery Warmer tile redesigned
+The CarPlay Battery Warmer tile now shows one temperature, BMS Min Temp, the battery temperature the countdown is for. Before, its big number was the heater's own temperature, so it could read 73°F above a countdown to 70°F while the battery was at 50°F. While warming, an amber glow rises from the bottom of the tile, growing as the heater runs hotter than the battery. When the warmer is off, the tile shows Off and BMS Min Temp.
+
+### CHANGE: CarPlay Beta page is back
+The Beta page returns with two tiles: the new Regen tile and the redesigned Battery Warmer. Battery Health, Elevation, Drive Session, Drive Time, Internet Connection and Module Temps have left the Beta page and stay available in Customize Tiles.
+
+---
 ## Build 213 — FIX: Internet Connection tile on the CarPlay Dashboard; CHANGE: it pauses behind other CarPlay apps - App Store Version 3.5
 
 NOTE TO TESTERS:  This is RC2 for Version 3.5.  
