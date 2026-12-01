@@ -9,6 +9,15 @@ nav_order: 5
 
 
 ---
+## Build 216 — NEW: Charging Time and Total Time; CHANGE: Regen in drive CSV export
+
+### NEW: Charging Time and Total Time
+A charging session's page in History now shows Charging Time, counted from when charging began, in place of Duration. If the session started with the battery warmer running on the way to the charger, a Total Time tile beside it shows the whole session, warmer included. The share image shows the same tiles, and its headline now quotes the charging time. This applies to sessions recorded before this build too. Requested by TheIoniqGuy - thank you!
+
+### CHANGE: Regen in drive CSV export
+A drive's Export Data (CSV) in History now includes its Regen, the same value shown on its page and share image.
+
+---
 ## Build 215 — NEW: CarPlay Big page; CHANGE: Open on Connect, Customize Tiles reorganized; FIX: History crash
 
 ### NEW: CarPlay Big page
