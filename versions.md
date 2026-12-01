@@ -9,6 +9,24 @@ nav_order: 5
 
 
 ---
+## Build 215 — NEW: CarPlay Big page; CHANGE: Open on Connect, Customize Tiles reorganized; FIX: History crash
+
+### NEW: CarPlay Big page
+A new Big page, right after Driving, shows up to four tiles in one row at about twice the Driving size on a full screen, and smaller on a split screen. It's for anyone who finds the Driving tiles hard to read. It starts with Pack SoC, Tire Pressure & Temp, Range and Speed; choose your own in Settings ▸ CarPlay ▸ Customize Tiles ▸ Big Page. Removing every tile removes the page.
+
+### CHANGE: Open on Connect
+Settings ▸ CarPlay ▸ Open Driving Page on Connect is now Open on Connect, with a choice of Driving (the default), Big or Status. Your current setting carries over. With Driving or Big, connecting while charging still opens Charging, and a charge ending on the Charging page now returns you to Big if that's your choice.
+
+### CHANGE: Customize Tiles reorganized
+Customize Tiles is now four rows, Driving Page – Full, Driving Page – Split, Big Page and Maps, each opening its own editor that works the same way. About these layouts is always shown below them, one entry per layout. Reset to Defaults now resets only the layout you're editing.
+
+### FIX: CarPlay page names and Help tips
+When the page names at the top of CarPlay don't fit, such as Spanish with Parking and Charging on a split screen, they now shrink instead of running off the edges. A Help tip whose tile has no data yet now shows its dash at the size of the tip's picture.
+
+### FIX: History crash on a charging session that ended before it started
+If History held two unfinished charging sessions, for example one synced from another device on your iCloud account, the app could close the newer one at the older one's start, so it ended before it began. Opening it in History crashed the app. Such sessions now open normally, and a session can no longer be saved ending before it started.
+
+---
 ## Build 214 — NEW: Regen on every drive and a CarPlay Regen tile; CHANGE: Battery Warmer tile redesigned, CarPlay Beta page is back
 
 NOTE TO TESTERS:  This is the first build of Version 3.6.  
