@@ -9,6 +9,26 @@ nav_order: 5
 
 
 ---
+## Build 217 — FIX: History stutter during a drive, late chart points; CHANGE: one decimal on the Regeneration and Power dials
+
+NOTE TO TESTERS: Thank you for all your continued beta test feedback!
+
+### FIX: History stutters while a drive is recording
+Viewing a session's page, or a signal's page under History → Signals, while a drive was being recorded made the app stutter, because the page redrew all of its charts every 5s. A finished session's page now stays still, the page of the session in progress still updates as it records, and a signal's page redraws only when new readings of that signal arrive, once a minute. Thanks Gary!
+
+### FIX: Chart point hours after the car was parked
+When the adapter's link dropped with no drive in progress (during a charge, with the car on in Park, or just after a drive ended), the last minute of readings was saved later and its repeated values were given that later time. That minute is now saved when the link drops, and a repeated value never carries a time after its own minute. History already recorded is not changed.
+
+### CHANGE: One decimal place on the Regeneration and Power dials
+The Regeneration and Power dials on the Dashboard now show their live value to one decimal place ("12.4kW"), matching the CarPlay Power tile. They used to show whole numbers. Thanks BelgiumRoland and Sintacks!
+
+### CHANGE: Battery Warmer tile turns amber while heating
+On CarPlay, the Battery Warmer tile's temperature turns amber while the warmer is heating, matching the heater symbol and glow. When the warmer is off, the number is white as before. Thanks Brent!
+
+### CHANGE: Charger database refreshed
+The built-in DC fast-charger database is refreshed to the 2026-12-05 build: 63,299 sites, up from 62,560.
+
+---
 ## Build 216 — NEW: Charging Time and Total Time; CHANGE: Regen in drive CSV export
 
 ### NEW: Charging Time and Total Time
