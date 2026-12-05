@@ -5,14 +5,14 @@
     "dcfc": {
       "formats": {
         "1": {
-          "generatedAt": "2026-11-24T14:38:32Z",
-          "dataVersion": 515597,
-          "recordCount": 62722,
-          "url": "https://github.com/Burlingame-Engineering/ioniq5-charger-data/releases/download/data-2026-11-24-1438/dcfc-v1-2026-11-24-1438.bin.gz",
-          "gzBytes": 3021286,
-          "gzSHA256": "dd09222d91d0f6b692bb47f590750487de1e10c052ccb1ee063b89d4804987cd",
-          "binBytes": 8274340,
-          "binSHA256": "d6144654d97816fcbea5306675ab315af737a4f288f49da93d26ec3a37f2d375"
+          "generatedAt": "2026-12-05T20:17:55Z",
+          "dataVersion": 516579,
+          "recordCount": 63299,
+          "url": "https://github.com/Burlingame-Engineering/ioniq5-charger-data/releases/download/data-2026-12-05-2017/dcfc-v1-2026-12-05-2017.bin.gz",
+          "gzBytes": 3049521,
+          "gzSHA256": "29577fdc317e3586d580b69b1eca3c5f56259d87a038682b5f6b3b34a0ca9abc",
+          "binBytes": 8350231,
+          "binSHA256": "d65bff828b824064f750c440f20cfb9aa916136400d0de372c10ad8a866cfb3e"
         }
       }
     }
