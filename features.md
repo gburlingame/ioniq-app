@@ -13,8 +13,11 @@ A real-time diagnostics app for the Hyundai, Kia, and Genesis E-GMP family. Conn
 ### CarPlay
 
 * **Driving page** — Two rows of live chips: pack state of charge, pack power, range, cell delta, 12V state, motor RPM, headlights, odometer — and tire pressures, climate, preconditioning, battery heater, battery temperature, regen power, brake light, nearest DC charger
-* **Customize Tiles** — *New in Version 3.0:* Choose which of the 20 tiles appear and where they sit, with separate full-screen (2×8) and split-screen (2×4) layouts
-* **Help for every tile** — *New in Version 3.0:* Each tile on your layout has its own authored Help page, illustrated with the live tile itself
+* **Customize Tiles** — Choose which of the 27 tiles appear and where they sit, with separate full-screen (2×8) and split-screen (2×4) layouts
+* **New tiles** — *New in Version 3.5:* Elevation, Internet Connection, Battery Health, Module Temps, Drive Session, and Drive Time
+* **Tiles during navigation** — *New in Version 3.5:* Switch between the navigation map and your tile grid as often as you like; guidance keeps running, and a turn reminder appears at the bottom of the grid as each turn approaches
+* **Elevation on every vehicle** — *New in Version 3.5:* When your vehicle's CarPlay sends no altitude, the app's own altitude engine supplies one from GPS and your phone's barometer. Settings → Elevation shows your current elevation and what the app has learned about your vehicle
+* **Help for every tile** — Each tile on your layout has its own authored Help page, illustrated with the live tile itself
 * **Status page** — Connection state, ECU scan status, and polling headroom, available any time
 * **Dynamic Charging page** — Appears on its own when a charging session begins
 * **Apple Dashboard** — A live charger map with two tiles of your choosing beside it
@@ -28,8 +31,11 @@ A real-time diagnostics app for the Hyundai, Kia, and Genesis E-GMP family. Conn
 * **Data worth trusting** — U.S. and Canadian sites come straight from the U.S. DOE / NRCan Alternative Fuels Data Center; Open Charge Map covers the rest of the world. Stations only Teslas can use are excluded
 * **Filters that apply instantly** — By minimum speed (≥50kW and up) and by charging network, anywhere in the world
 * **Turn-by-turn navigation** — Route to a charger or a searched address, talked through every turn in a voice you pick
-* **Saved destinations** — Keep the places you come back to
+* **Full turn details on your head-up display** — *New in Version 3.5:* Roundabout exits, which side a highway exit is on and its number, and "keep left" or "keep right" forks reach your vehicle's head-up display and instrument cluster, with turn symbols that show the real maneuver
+* **A trip time that keeps moving, and faster-route offers** — *New in Version 3.5:* Remaining time comes from Apple's own estimate for the road you're on and counts down between refreshes; when a route at least three minutes and 10% quicker turns up, a banner offers it
+* **Saved destinations** — Keep the places you come back to. *New in Version 3.5:* Place a pin exactly where you turn in, find your contacts' addresses as you type, and save a recent destination in one tap
 * **Estimated arrival SoC** — Your projected state of charge on arrival, averaged over recent projections so it settles instead of jumping
+* **Share live data with ABRP** — *New in Version 3.5:* Link your vehicle to ABRP (A Better Routeplanner) and the app sends live state of charge, power, speed, location, temperatures, tire pressures, and charging state, so ABRP can update your plans. Off by default; data goes directly from the app to ABRP
 * **Updates without an App Store release** — Settings → Navigation → Check for Update swaps in a newer charger database in place
 
 ### Range and efficiency
@@ -45,6 +51,7 @@ A real-time diagnostics app for the Hyundai, Kia, and Genesis E-GMP family. Conn
 * **EVSE max voltage / current / power** — J1772 + CCS
 * **Control Pilot duty cycle** — The EVSE's advertised max-current capability
 * **ICCU input voltage and AC current**
+* **Charge-port temperatures** — *New in Version 3.5:* The charge port's AC and DC inlet temperatures while a charge runs, on CarPlay and your phone, and recorded to History
 
 ### Preconditioning readiness ETA
 
@@ -75,10 +82,15 @@ A real-time diagnostics app for the Hyundai, Kia, and Genesis E-GMP family. Conn
 
 * **Charging sessions** — Every charge recorded automatically: peak power, energy added, duration, EVSE max voltage / current / power, and a full set of charts
 * **Driving sessions** — Distance, max and average speed, energy used, and net efficiency, with speed, current, state-of-charge, and gear charts
+* **Journey** — *New in Version 3.5:* Every drive records its route. Color it by efficiency, speed, elevation, or power, tap any stretch to read its efficiency, speed, elevation change, grade, and power, and export it as GPX
+* **Elevation graph** — *New in Version 3.5:* Each drive's page and share card chart the elevation along the way
+* **Where you charged** — *New in Version 3.5:* Charging sessions record where they happened, with a map on the session page and its share card
+* **Final Energy** — *New in Version 3.5:* The pack's available energy when each session ended
 * **Signal history** — Long-term time-series for every recorded signal, with tap-through charts spanning your whole recording history
-* **Session photos** — Attach a photo to any session
+* **More than one vehicle** — *New in Version 3.5:* A Vehicle picker keeps each vehicle's sessions, signals, and statistics apart, and appears once a second vehicle has connected
+* **Session photos** — Attach a photo to any session. *New in Version 3.5:* Take one with the camera, or choose from your library
 * **Share a session** — Export any session as an image, charts and all
-* **iCloud sync** — Sessions, signals, and photos sync across your iPhone, iPad, and other Apple devices
+* **iCloud sync** — Sessions, signals, and photos sync across your iPhone, iPad, and other Apple devices. *New in Version 3.5:* Your settings sync too: units, themes, language, Dashboard and CarPlay layouts, charger filters, saved destinations, tire settings, and vehicle nicknames
 
 ### Inspect
 
@@ -101,7 +113,7 @@ Powerful tools to help enthusiasts learn more about their vehicles, with result 
 ### Settings and customization
 
 * **Themes** — Eight palettes, chosen separately for the app and for CarPlay
-* **Units your way** — Independent preferences for temperature, distance, speed, pressure, power, and efficiency
+* **Units your way** — Independent preferences for temperature, distance, speed, pressure, power, and efficiency. *New in Version 3.5:* MPGe for efficiency
 * **Appearance** — Auto, Light, or Dark
 * **Reorder the Dashboard** — Drag sections into the order you want, or hide the ones you don't use
 * **Auto-Connect** — Reconnect to your adapter automatically on launch and after drops
