@@ -9,6 +9,23 @@ nav_order: 5
 
 
 ---
+## Build 218 — NEW: Export many sessions at once; CHANGE: Metric or My Units in CSV exports
+
+NOTE TO TESTERS: Please try the new Export Sessions and let me know whether the dates and vehicle names come through cleanly - tap the share button (the box with an arrow) at the top right of History.
+
+### NEW: Export many sessions at once
+History has a new share button. Pick a From and a To date, choose Driving Sessions, Charging Sessions or both, and you get one CSV file per kind with a row for each session and its details as columns, ready for a spreadsheet pivot table. It covers the vehicle History is showing, and values the car never reported are left blank. Turn on One File per Session to also get each session's complete file.
+
+### CHANGE: Metric or My Units in CSV exports
+A session's Export Data (CSV), and the new Export Sessions, now offer Metric or My Units. My Units writes distances, speeds, temperatures and tire pressures in the units you chose in Settings; Metric is what the export has always written.
+
+### CHANGE: Drives export where they started and ended
+A drive's CSV now includes the latitude and longitude where it started and ended, for drives recorded since Build 177.
+
+### FIX: Exported file names on other calendars
+On a phone set to a calendar other than the Gregorian one, an exported session's file is now named with the everyday year. A phone set to the Buddhist calendar named a 2026 drive 2569.
+
+---
 ## Build 217 — FIX: History stutter during a drive, late chart points; CHANGE: one decimal on the Regeneration and Power dials
 
 NOTE TO TESTERS: Thank you for all your continued beta test feedback!
