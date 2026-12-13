@@ -9,6 +9,20 @@ nav_order: 5
 
 
 ---
+## Build 219 — NEW: Chassis RPM tile on CarPlay; CHANGE: Lights section on the Dashboard
+
+NOTE TO TESTERS: Chassis RPM is on the CarPlay Beta page. On an all-wheel-drive vehicle, watch the front axle as the front motor drops out and joins in.
+
+### NEW: Chassis RPM tile on CarPlay
+One tile for both motors: your vehicle from above, front at the top, with the faster motor's speed in the middle. Each axle fills as its motor speeds up and its wheels light while it turns, so you can see the front motor join in and drop out. On a single-motor vehicle, the axle without a motor is drawn as an outline. It's on the Beta page and in Customize Tiles, and Front RPM and Rear RPM tiles are unchanged. Thanks Pelleplutt!
+
+### CHANGE: Lights section on the Dashboard
+Brake Light and Headlights have moved out of Overview into their own section, Lights, directly below it. Lights collapses and reorders like the other sections. If you have rearranged your Dashboard, Lights appears directly below Overview wherever you put it. Thanks BelgiumRoland!
+
+### FIX: Brake Light and Headlights tiles are the same height
+The two tiles in Lights are now the same height, and the Headlights tile no longer changes size when the headlights turn on or off.
+
+---
 ## Build 218 — NEW: Export many sessions at once; CHANGE: Metric or My Units in CSV exports
 
 NOTE TO TESTERS: Please try the new Export Sessions and let me know whether the dates and vehicle names come through cleanly - tap the share button (the box with an arrow) at the top right of History.
