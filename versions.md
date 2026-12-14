@@ -9,6 +9,12 @@ nav_order: 5
 
 
 ---
+## Build 220 — FIX: Some IONIQ 9s shown as an IONIQ 5
+
+### FIX: Some IONIQ 9s were shown as an IONIQ 5
+An IONIQ 9 whose VIN starts with KM8M was shown as an IONIQ 5 and read with IONIQ 5 settings, so its battery size, cell count and tire pressures were wrong. It is now recognized as an IONIQ 9 and read with the IONIQ 9 settings. Thanks Richard!
+
+---
 ## Build 219 — NEW: Chassis RPM tile on CarPlay; CHANGE: Lights section on the Dashboard
 
 NOTE TO TESTERS: Chassis RPM is on the CarPlay Beta page. On an all-wheel-drive vehicle, watch the front axle as the front motor drops out and joins in.
