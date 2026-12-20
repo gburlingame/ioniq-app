@@ -9,6 +9,21 @@ nav_order: 5
 
 
 ---
+## Build 221 — NEW: Battery warmer and battery temperature on driving sessions; FIX: Journeys where GPS started late
+
+### NEW: Battery warmer on driving sessions
+If the battery warmer ran during a drive, the drive's page in History now has a Battery Warmer chart that shows when it was on, and a tile that shows for how long. Before, the warmer appeared only on charging sessions, so a drive with no DC charge afterward didn't show it at all.
+
+### NEW: Battery Temp chart on driving sessions
+Every drive now has a chart of the battery's minimum and maximum temperature. It sits right below the Battery Warmer chart, so you can see how the two change while the warmer runs. The new charts and tile are also on the image you share, and they work for drives you have already recorded.
+
+### FIX: Battery Temp tile on drives that end at a charger
+A drive that ended when you plugged in could show the battery temperatures at that moment instead of the drive's lowest and highest. New drives show the right range. Drives already recorded keep the old numbers on the tile, but their new Battery Temp chart is correct.
+
+### FIX: Journeys where GPS started late
+If GPS started partway through a drive, the Journey map now tells you how far into the drive that was, and the slider covers only the part that was recorded. Before, the first part of the slider did nothing. The image you share says it too, and the drive's CSV export now leaves the start location blank instead of giving a point partway along the route. This also applies to drives you have already recorded.
+
+---
 ## Build 220 — FIX: Some IONIQ 9s shown as an IONIQ 5
 
 ### FIX: Some IONIQ 9s were shown as an IONIQ 5
