@@ -9,6 +9,12 @@ nav_order: 5
 
 
 ---
+## Build 222 — NEW: Hyundai STARIA Electric support - starting its onboarding process
+
+### NEW: Hyundai STARIA Electric
+The STARIA Electric is now recognized as a STARIA Electric instead of an IONIQ 5. Its battery is the same 84kWh pack as the IONIQ 5 Long Range's, so the battery readings carry over unchanged. The motor gauge reads the van's single front motor, and tire warnings use the van's placard pressures (43psi front, 48psi rear). Thanks Eddy!
+
+---
 ## Build 221 — NEW: Battery warmer and battery temperature on driving sessions; FIX: Journeys where GPS started late
 
 ### NEW: Battery warmer on driving sessions
